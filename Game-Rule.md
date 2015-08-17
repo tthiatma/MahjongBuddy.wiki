@@ -1,0 +1,1 @@
+Supported Rule: Hongkong Rule
